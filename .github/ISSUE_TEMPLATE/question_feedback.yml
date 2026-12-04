@@ -1,5 +1,5 @@
-name: 题目 / 评分问题 (Question Feedback)
-description: 题目无法作答、靶场环境异常、交卷失败、评分疑问等
+name: 题目 / 靶场问题 (Question Feedback)
+description: 题目无法作答、靶场环境异常、交卷失败、结果有疑问等
 labels: ["题目问题"]
 body:
   - type: markdown
@@ -21,7 +21,7 @@ body:
         - 题目无法作答
         - 靶场环境异常
         - 交卷失败 / 报错
-        - 评分疑问
+        - 结果有疑问
         - 其他
     validations:
       required: true
