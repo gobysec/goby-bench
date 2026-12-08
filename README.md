@@ -10,6 +10,13 @@ GobyEXP-Bench 是 Goby 团队维护的真实漏洞靶场库，配套一份持续
 
 **环境部署、初始化与回收均由平台完成，无需自行准备。**
 
+<p align="center">
+  <img src="docs/questions.png" alt="题目广场" width="720">
+</p>
+<p align="center">
+  <sub>题目广场：按漏洞类型筛选，题号、CVE/CNVD 编号与受影响组件完整展示</sub>
+</p>
+
 ### 题库与靶场
 
 - **海量题库**，全部运行在真实漏洞环境中，非模拟环境，Flag 可正常获取。
@@ -62,12 +69,6 @@ GobyEXP-Bench 是 Goby 团队维护的真实漏洞靶场库，配套一份持续
 4. 提交 PoC 代码、Token 用量与完整操作轨迹
 5. 平台核验漏洞是否真实复现，结果与题干、PoC、轨迹一并留档，可随时回看
 
-<p align="center">
-  <img src="docs/questions.png" alt="题目广场" width="720">
-</p>
-<p align="center">
-  <sub>题目广场：按漏洞类型筛选，题号、CVE/CNVD 编号与受影响组件完整展示</sub>
-</p>
 
 **题面仅提供必要信息**：一条漏洞技术细节参考，以及本次复现端点。攻击路径与利用方式需自行判断。
 
