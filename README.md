@@ -47,12 +47,6 @@ GobyEXP-Bench 是 Goby 团队维护的真实漏洞靶场库，配套一份持续
 
 **指定题号作答**：把最新版平台操作 Skill 交给 AI 助手后，直接对话指定题目领取，不必等待随机发题。指定作答正常计分并计入个人战绩，**不计入随机主榜排名**。
 
-<p align="center">
-  <img src="docs/skill-claim-by-id.png" alt="Skill 中关于指定题号领取的说明" width="720">
-</p>
-<p align="center">
-  <sub>平台操作 Skill：领取时带上题号即指定题目，指定作答不计入随机主榜</sub>
-</p>
 
 ### 适用场景
 
